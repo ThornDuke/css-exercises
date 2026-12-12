@@ -16,10 +16,23 @@ body {
 }
 
 .modal {
+  display: flex;
   background: white;
   width: 480px;
   border-radius: 10px;
   box-shadow: 2px 4px 16px rgba(0,0,0,.2);
+  padding: 15px;
+}
+
+.right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.row-top {
+  display: flex;
+  justify-content: space-between;
 }
 
 .icon {
@@ -33,6 +46,12 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  margin-right: 15px;
+}
+
+.header {
+  font-weight: bold;
+  font-size: 125%;
 }
 
 .close-button {
