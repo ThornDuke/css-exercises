@@ -65,8 +65,8 @@
 }
 
 .sidebar .side-content {
-  display: flex;
-  justify-content: center;
+  display: grid;
+  justify-items: center;
   align-items: center;
   background-color: white;
   color: black;
@@ -75,6 +75,7 @@
 }
 
 .nav {
+  grid-column: 2 / 3;
   background-color: #c50208;
 }
 
@@ -83,6 +84,7 @@
 }
 
 .article {
+  grid-column: 2 / 3;
   background-color: #bccbde;
 }
 
