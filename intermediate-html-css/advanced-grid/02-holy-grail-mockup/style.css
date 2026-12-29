@@ -51,7 +51,7 @@
   grid-row: 2 / 4;
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-rows: min-content repeat(3, 1fr);
+  grid-template-rows: repeat(4, 1fr);
   gap: 50px;
   background-color: #c50208;
 }
@@ -64,10 +64,14 @@
   border-radius: 10px;
 }
 
-.sidebar .side-content {
+.sidebar .side-content,
+.sidebar .photo {
   display: grid;
   justify-items: center;
   align-items: center;
+}
+
+.sidebar .side-content {
   background-color: white;
   color: black;
   font-size: 16px;
